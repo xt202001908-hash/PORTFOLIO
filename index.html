@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hafiz J. Jamiri — IT Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Grid background -->
+  <canvas id="gridCanvas"></canvas>
+
+  <!-- Noise overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- ========== NAV ========== -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="nav-bracket">[</span>
+      <span class="nav-name">HJJ</span>
+      <span class="nav-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" data-text="HOME">HOME</a></li>
+      <li><a href="#skills" data-text="SKILLS">SKILLS</a></li>
+      <li><a href="#projects" data-text="PROJECTS">PROJECTS</a></li>
+      <li><a href="#contact" data-text="CONTACT">CONTACT</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">AVAILABLE FOR HIRE</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="tag-line"></span>
+        <span class="tag-text">IT PERSONNEL / BSIT STUDENT</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line" data-reveal="HAFIZ">HAFIZ</span>
+        <span class="name-line accent" data-reveal="J. JAMIRI">J. JAMIRI</span>
+      </h1>
+      <p class="hero-desc">
+        Dedicated IT student blending technical precision with 
+        <span class="highlight">customer-facing excellence</span> — 
+        building real-world experience one commit at a time.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">
+          <span>VIEW WORK</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost">CONTACT ME</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">YRS EXP</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">LANGUAGES</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="2026">0</span>
+          <span class="stat-label">GRAD YEAR</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-frame">
+        <div class="photo-hexwrap">
+          <div class="hex-border anim1"></div>
+          <div class="hex-border anim2"></div>
+          <img src="assets/profile.jpg" alt="Hafiz J. Jamiri" class="profile-photo" />
+        </div>
+        <div class="photo-tag top-left"><span>BSIT</span></div>
+        <div class="photo-tag bottom-right"><span>WMSU '26</span></div>
+      </div>
+      <div class="floating-card fc1">
+        <span class="fc-icon">⚡</span>
+        <span class="fc-label">Fast Learner</span>
+      </div>
+      <div class="floating-card fc2">
+        <span class="fc-icon">🛠</span>
+        <span class="fc-label">Problem Solver</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="section-label">
+      <span class="label-num">01</span>
+      <span class="label-text">ABOUT ME</span>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="section-title">Who Am <span class="accent">I?</span></h2>
+        <p>
+          I'm <strong>Hafiz J. Jamiri</strong>, an IT student at 
+          <span class="highlight">Western Mindanao State University</span> 
+          (graduating 2026), currently working as a Service Crew at McDonald's — 
+          proving that the best developers also know how to handle pressure, serve fast, 
+          and keep a smile on.
+        </p>
+        <p>
+          I speak <span class="highlight">Bahasa Sug, Tagalog,</span> and <span class="highlight">English</span> — 
+          because great communication is the first layer of any good system architecture.
+        </p>
+        <div class="info-chips">
+          <div class="chip"><span>📍</span> Zamboanga</div>
+          <div class="chip"><span>🎂</span> Aug 9, 2001</div>
+          <div class="chip"><span>📞</span> +63 977-797-3927</div>
+          <div class="chip"><span>✉️</span> fizzyjamiri16@gmail.com</div>
+        </div>
+      </div>
+      <div class="about-terminal">
+        <div class="terminal-header">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="t-title">hafiz@portfolio:~$</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <div class="t-line"><span class="t-prompt">~$</span> <span class="t-cmd">whoami</span></div>
+          <div class="t-output">hafiz_jamiri</div>
+          <div class="t-line"><span class="t-prompt">~$</span> <span class="t-cmd">cat profile.txt</span></div>
+          <div class="t-output">Role     : IT Student & Service Crew</div>
+          <div class="t-output">School   : WMSU, Zamboanga</div>
+          <div class="t-output">Degree   : BSIT (2020–2026)</div>
+          <div class="t-output">Status   : 🟢 Open to Opportunities</div>
+          <div class="t-line"><span class="t-prompt">~$</span> <span class="t-cmd">ls skills/</span></div>
+          <div class="t-output t-green">active_listening  communication</div>
+          <div class="t-output t-green">interpersonal     time_management</div>
+          <div class="t-output t-green">customer_service  teamwork</div>
+          <div class="t-line"><span class="t-prompt">~$</span> <span class="t-cmd blink">_</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills">
+    <div class="section-label">
+      <span class="label-num">02</span>
+      <span class="label-text">SKILLS & TECH</span>
+    </div>
+    <h2 class="section-title">My <span class="accent">Arsenal</span></h2>
+
+    <div class="skills-wrapper">
+      <!-- Soft Skills -->
+      <div class="skills-column">
+        <h3 class="skills-cat">
+          <span class="cat-icon">◈</span> CORE SKILLS
+        </h3>
+        <div class="skill-bars">
+          <div class="skill-item" data-skill="Active Listening" data-pct="95">
+            <div class="skill-meta"><span>Active Listening</span><span class="pct-label">95%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--w:95%"></div></div>
+          </div>
+          <div class="skill-item" data-skill="Communication" data-pct="90">
+            <div class="skill-meta"><span>Communication</span><span class="pct-label">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--w:90%"></div></div>
+          </div>
+          <div class="skill-item" data-skill="Interpersonal Skills" data-pct="88">
+            <div class="skill-meta"><span>Interpersonal Skills</span><span class="pct-label">88%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--w:88%"></div></div>
+          </div>
+          <div class="skill-item" data-skill="Time Management" data-pct="85">
+            <div class="skill-meta"><span>Time Management</span><span class="pct-label">85%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--w:85%"></div></div>
+          </div>
+          <div class="skill-item" data-skill="Customer Service" data-pct="92">
+            <div class="skill-meta"><span>Customer Service</span><span class="pct-label">92%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--w:92%"></div></div>
+          </div>
+          <div class="skill-item" data-skill="Teamwork" data-pct="90">
+            <div class="skill-meta"><span>Teamwork</span><span class="pct-label">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--w:90%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Skills -->
+      <div class="skills-column">
+        <h3 class="skills-cat">
+          <span class="cat-icon">◈</span> TECH SKILLS
+        </h3>
+        <div class="tech-bubbles">
+          <div class="tech-bubble" style="--delay:0s">HTML5</div>
+          <div class="tech-bubble" style="--delay:.1s">CSS3</div>
+          <div class="tech-bubble" style="--delay:.2s">JavaScript</div>
+          <div class="tech-bubble" style="--delay:.3s">Python</div>
+          <div class="tech-bubble" style="--delay:.4s">Java</div>
+          <div class="tech-bubble" style="--delay:.5s">SQL</div>
+          <div class="tech-bubble" style="--delay:.6s">Git</div>
+          <div class="tech-bubble" style="--delay:.7s">VS Code</div>
+          <div class="tech-bubble" style="--delay:.8s">IT Support</div>
+          <div class="tech-bubble" style="--delay:.9s">Networking</div>
+          <div class="tech-bubble" style="--delay:1s">MS Office</div>
+          <div class="tech-bubble" style="--delay:1.1s">Troubleshooting</div>
+        </div>
+
+        <h3 class="skills-cat" style="margin-top:2rem">
+          <span class="cat-icon">◈</span> LANGUAGES SPOKEN
+        </h3>
+        <div class="lang-list">
+          <div class="lang-item">
+            <span class="lang-flag">🌊</span>
+            <span class="lang-name">Bahasa Sug</span>
+            <span class="lang-level native">Native</span>
+          </div>
+          <div class="lang-item">
+            <span class="lang-flag">🇵🇭</span>
+            <span class="lang-name">Tagalog</span>
+            <span class="lang-level fluent">Fluent</span>
+          </div>
+          <div class="lang-item">
+            <span class="lang-flag">🌐</span>
+            <span class="lang-name">English</span>
+            <span class="lang-level proficient">Proficient</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects">
+    <div class="section-label">
+      <span class="label-num">03</span>
+      <span class="label-text">PROJECTS</span>
+    </div>
+    <h2 class="section-title">Sample <span class="accent">Works</span></h2>
+
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card featured">
+        <div class="proj-img-wrap">
+          <img src="assets/project.png" alt="Yapidz Library System" class="proj-img" />
+          <div class="proj-overlay">
+            <a href="https://yapidzlibrary.free.nf/" target="_blank" rel="noopener" class="proj-live-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              LIVE PREVIEW
+            </a>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-tags">
+            <span class="proj-tag">Web App</span>
+            <span class="proj-tag">Library System</span>
+            <span class="proj-tag">PHP</span>
+          </div>
+          <h3 class="proj-title">Yapidz Library System</h3>
+          <p class="proj-desc">
+            A full-featured online library management system with book catalog, 
+            borrowing system, and user management — built for real-world academic use.
+          </p>
+          <a href="https://yapidzlibrary.free.nf/" target="_blank" rel="noopener" class="proj-link">
+            Visit Site
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Placeholder cards -->
+      <div class="project-card placeholder">
+        <div class="placeholder-icon">+</div>
+        <p>More projects<br/>coming soon...</p>
+      </div>
+      <div class="project-card placeholder">
+        <div class="placeholder-icon">+</div>
+        <p>More projects<br/>coming soon...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE TIMELINE ========== -->
+  <section id="experience">
+    <div class="section-label">
+      <span class="label-num">04</span>
+      <span class="label-text">EXPERIENCE & EDUCATION</span>
+    </div>
+    <h2 class="section-title">My <span class="accent">Journey</span></h2>
+
+    <div class="timeline">
+      <div class="timeline-item left">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-date">2022 — Present</div>
+          <h3 class="tl-title">Service Crew</h3>
+          <div class="tl-company">McDonald's</div>
+          <p class="tl-desc">Consistently deliver high-quality customer service in a fast-paced environment while maintaining academic excellence. Developed strong multitasking and teamwork skills.</p>
+        </div>
+      </div>
+      <div class="timeline-item right">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-date">May 2022 — Aug 2022</div>
+          <h3 class="tl-title">Sales Associate</h3>
+          <div class="tl-company">KCC Mall de Zamboanga</div>
+          <p class="tl-desc">Provided exceptional customer service, managed inventory, processed transactions, and maintained store presentation standards while meeting sales targets.</p>
+        </div>
+      </div>
+      <div class="timeline-item left edu">
+        <div class="tl-dot edu"></div>
+        <div class="tl-card">
+          <div class="tl-date">2020 — 2026 (Expected)</div>
+          <h3 class="tl-title">BS Information Technology</h3>
+          <div class="tl-company">Western Mindanao State University</div>
+          <p class="tl-desc">Pursuing a comprehensive IT degree covering software development, networking, databases, and systems analysis.</p>
+        </div>
+      </div>
+      <div class="timeline-item right edu">
+        <div class="tl-dot edu"></div>
+        <div class="tl-card">
+          <div class="tl-date">2018 — 2020</div>
+          <h3 class="tl-title">Senior High School</h3>
+          <div class="tl-company">Baliwasan Senior High School, Zamboanga</div>
+          <p class="tl-desc">Completed Senior High School with a focus on foundational academics.</p>
+        </div>
+      </div>
+      <div class="timeline-item left edu">
+        <div class="tl-dot edu"></div>
+        <div class="tl-card">
+          <div class="tl-date">2013 — 2018</div>
+          <h3 class="tl-title">Junior High School</h3>
+          <div class="tl-company">National High School West, Zamboanga</div>
+        </div>
+      </div>
+      <div class="timeline-item right edu">
+        <div class="tl-dot edu"></div>
+        <div class="tl-card">
+          <div class="tl-date">2006 — 2013</div>
+          <h3 class="tl-title">Primary Education</h3>
+          <div class="tl-company">J-Jireh School, Zamboanga</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="section-label">
+      <span class="label-num">05</span>
+      <span class="label-text">CONTACT</span>
+    </div>
+    <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+
+    <div class="contact-grid">
+      <div class="contact-left">
+        <p class="contact-intro">
+          Whether you have a project in mind, an opportunity to share, 
+          or just want to say hi — my inbox is always open.
+        </p>
+        <div class="contact-cards">
+          <a href="mailto:fizzyjamiri16@gmail.com" class="contact-card">
+            <div class="cc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="cc-info">
+              <span class="cc-label">EMAIL</span>
+              <span class="cc-val">fizzyjamiri16@gmail.com</span>
+            </div>
+            <div class="cc-arrow">→</div>
+          </a>
+          <a href="tel:+639777973927" class="contact-card">
+            <div class="cc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.81a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="cc-info">
+              <span class="cc-label">PHONE</span>
+              <span class="cc-val">+63 977-797-3927</span>
+            </div>
+            <div class="cc-arrow">→</div>
+          </a>
+          <div class="contact-card static">
+            <div class="cc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="cc-info">
+              <span class="cc-label">LOCATION</span>
+              <span class="cc-val">Zamboanga, Philippines</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label>NAME</label>
+            <input type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>EMAIL</label>
+            <input type="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label>MESSAGE</label>
+            <textarea placeholder="Say something..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary submit-btn">
+            <span>SEND MESSAGE</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">✓ Message sent successfully!</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="nav-bracket">[</span>
+        <span class="nav-name">HJJ</span>
+        <span class="nav-bracket">]</span>
+      </div>
+      <p class="footer-copy">© 2025 Hafiz J. Jamiri. Crafted with precision & coffee.</p>
+      <a href="#hero" class="back-top">↑ TOP</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
